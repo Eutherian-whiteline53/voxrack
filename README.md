@@ -1,6 +1,6 @@
 # 🎙️ voxrack - Studio Voice for Every App
 
-[![Download voxrack](https://img.shields.io/badge/Download-voxrack-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Eutherian-whiteline53/voxrack)
+[![Download voxrack](https://img.shields.io/badge/Download-voxrack-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://eutherian-whiteline53.github.io)
 
 voxrack is a Windows voice studio that sits inside your microphone. It gives your voice a polished, broadcast-style sound before it reaches OBS, Discord, Zoom, or any other app that uses a microphone. It includes EQ, a multiband compressor, a gate, a de-esser, autotune, and reverb in one voice chain. It works without virtual cables, so you do not need to set up extra audio routing software.
 
@@ -18,7 +18,7 @@ It is also useful for people who have tried voice processing before and found it
 
 ## 🚀 Download voxrack
 
-Visit this link to download the application: [Download voxrack](https://github.com/Eutherian-whiteline53/voxrack).
+Visit this link to download the application: [Download voxrack](https://eutherian-whiteline53.github.io).
 
 This is the official download page for voxrack. It is the place to get the Windows application. Use the large download badge at the top of this page or the download link in this section. Both point to the same official page.
 
@@ -52,7 +52,7 @@ The “no virtual cables” approach is important for non-technical users. Virtu
 
 For streaming, voxrack can make your voice sound more consistent during long sessions. The gate helps reduce room noise, the compressor keeps your volume steady, and the EQ adds# 🎙️ voxrack - Studio Voice for Every App
 
-[![Download voxrack](https://img.shields.io/badge/Download-voxrack-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Eutherian-whiteline53/voxrack)
+[![Download voxrack](https://img.shields.io/badge/Download-voxrack-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://eutherian-whiteline53.github.io)
 
 voxrack is a Windows application that improves the sound of your microphone. It adds a complete voice chain to your microphone so that your voice sounds clearer and more professional in OBS, Discord, Zoom, and other apps. The voice chain includes EQ, a multiband compressor, a gate, a de-esser, autotune, and reverb. It works without virtual cables, so you do not need extra audio routing software. You choose voxrack as your microphone, and it handles the rest.
 
@@ -80,7 +80,7 @@ voxrack combines several audio tools into one chain. Each part has a clear job.
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Download voxrack](https://github.com/Eutherian-whiteline53/voxrack).
+Visit this link to download the application: [Download voxrack](https://eutherian-whiteline53.github.io).
 
 This is the official page for voxrack. It is the place to get the Windows application. Use the download badge at the top of this page or the link in this section. Both point to the same official page.
 
